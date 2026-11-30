@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Angel's Beauty</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/*
+VOICE: doux, rassurant, soigné : un cocon de paix, comme le décrivent les clientes.
+IDEA: la fresque d'anges du salon, ciel et nuages, devenue le décor du site.
+PICTURE: la vraie fresque de la cabine en grand, puis des cartes de prix nettes comme une carte de soins.
+COLOUR and TYPE: ivoire, ciel pêche de la fresque, bleu ardoise des nuages, touche d'or. Cormorant Garamond + Figtree.
+LAYOUT: mobile d'abord, réservation guidée en 3 étapes avec acompte, barre d'action en bas.
+*/
+:root{--bg:#fbf8f4;--bg2:#f3ece4;--ink:#24303f;--mute:#5f6875;--sky:#f6dcc8;--blue:#3c5677;--gold:#b48a4a;--card:#fff;--line:#e6dccf}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip;padding-bottom:76px}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(34px,5vw,50px)}
+h2 em,h1 em{font-style:italic;color:var(--blue);font-weight:500}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(5vw,18px)}
+.band{padding:clamp(56px,8vw,100px) 0}
+.lead{color:var(--mute);max-width:58ch;font-size:17px;margin:14px 0 0}
+.demo{background:var(--blue);color:#fff;text-align:center;font-size:13px;padding:6px 12px}
+header{position:sticky;top:0;z-index:20;background:rgba(251,248,244,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;height:66px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo svg{width:46px;height:26px;color:var(--gold)}
+.logo b{font:600 22px "Cormorant Garamond",serif;letter-spacing:.14em;white-space:nowrap}
+.links{display:flex;gap:24px;font-size:15px}.links a{text-decoration:none;color:var(--mute)}.links a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:999px;font:600 15px Figtree,sans-serif;text-decoration:none;border:1px solid var(--ink);color:var(--ink);background:transparent;cursor:pointer;white-space:nowrap}
+.btn.dk{background:var(--ink);color:#fff}
+.btn:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+@media(max-width:880px){.links,.nav .btn{display:none}}
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center;padding-block:clamp(28px,5vw,70px)}
+.hero h1{font-size:clamp(42px,6.2vw,76px)}
+.hero p{font-size:clamp(17px,2vw,19px);color:var(--mute);max-width:44ch;margin:18px 0 26px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.proof{display:flex;flex-wrap:wrap;gap:22px;margin-top:30px}
+.proof div{display:grid}.proof b{font:600 30px "Cormorant Garamond",serif}.proof span{font-size:14px;color:var(--mute)}
+.arch{position:relative}
+.arch img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:999px 999px 24px 24px;box-shadow:0 30px 60px -30px rgba(36,48,63,.45)}
+.arch .note{position:absolute;right:-8px;bottom:26px;background:var(--card);border-radius:18px;padding:14px 18px;box-shadow:0 12px 30px -12px rgba(36,48,63,.35);max-width:230px}
+.note b{display:block;font:600 20px "Cormorant Garamond",serif}.note span{font-size:14px;color:var(--mute)}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.arch{order:-1;max-width:420px;margin:0 auto;width:100%}.arch .note{right:8px}}
+/* laser */
+.laser{background:linear-gradient(180deg,var(--sky),var(--bg) 85%)}
+.lgrid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,4vw,56px);align-items:start;margin-top:34px}
+.lgrid>img{border-radius:24px;width:100%;aspect-ratio:3/4;object-fit:cover;background:#fff}
+.packs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:12px}
+.pack{background:var(--card);border-radius:18px;padding:18px;border:1px solid var(--line)}
+.pack small{color:var(--gold);font-weight:600;font-size:13px}
+.pack h3{font-size:22px;margin:4px 0 6px}
+.pack .px{font:600 28px "Cormorant Garamond",serif;color:var(--blue)}
+.pack.top{background:var(--ink);color:#fff;border-color:var(--ink)}.pack.top .px{color:var(--sky)}.pack.top small{color:var(--sky)}
+.zones{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.zones span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:14px;white-space:nowrap}
+.zones b{color:var(--blue);margin-left:6px}
+.free{margin-top:18px;background:var(--card);border-left:3px solid var(--gold);border-radius:12px;padding:14px 16px;font-size:15px}
+@media(max-width:760px){.lgrid{grid-template-columns:1fr}.lgrid>img{display:none}}
+/* soins */
+.tabs{display:flex;gap:8px;overflow-x:auto;padding:4px 0 12px;margin-top:26px}
+.tabs button{flex:none;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--mute);font:500 15px Figtree,sans-serif;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:0 36px;margin-top:8px}
+.row{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.row span{font-weight:500}.row small{display:block;color:var(--mute);font-size:13px;font-weight:400}
+.row b{font:600 21px "Cormorant Garamond",serif;color:var(--blue);white-space:nowrap}
+/* energie */
+.ener{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,60px);align-items:center}
+.ener img{border-radius:24px;width:100%;aspect-ratio:4/3;object-fit:cover}
+.ener ul{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:12px}
+.ener li{display:flex;justify-content:space-between;gap:12px;background:var(--card);border-radius:14px;padding:14px 16px;border:1px solid var(--line)}
+.ener li b{font:600 21px "Cormorant Garamond",serif;color:var(--blue);white-space:nowrap}
+@media(max-width:760px){.ener{grid-template-columns:1fr}}
+/* resa */
+.resa{background:var(--ink);color:#f4efe8}
+.resa h2 em{color:var(--sky)}
+.resa .lead{color:#c6ccd5}
+.book{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,4vw,56px);margin-top:30px;align-items:start}
+.steps{background:#fff;color:var(--ink);border-radius:24px;padding:clamp(18px,3vw,30px);display:grid;gap:16px}
+.st{font-size:13px;color:var(--gold);font-weight:600}
+label{display:grid;gap:6px;font-size:14px;color:var(--mute)}
+select,input{width:100%;min-height:48px;border-radius:12px;border:1px solid #d5ccc0;background:#fff;font:16px Figtree,sans-serif;padding:0 12px;color:var(--ink)}
+.days,.slots{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px}
+.days button,.slots button{flex:none;min-height:48px;border-radius:12px;border:1px solid #d5ccc0;background:#fff;font:500 14px Figtree,sans-serif;cursor:pointer;padding:6px 12px;color:var(--ink)}
+.days button{display:grid;line-height:1.2;min-width:62px;text-align:center}
+.days button[aria-pressed=true],.slots button[aria-pressed=true]{background:var(--blue);color:#fff;border-color:var(--blue)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.sum{background:var(--bg2);border-radius:14px;padding:14px 16px;font-size:15px;display:grid;gap:4px}
+.sum div{display:flex;justify-content:space-between;gap:10px}
+.done{display:none;background:#eef3ea;color:#2f5a2a;border-radius:14px;padding:14px 16px;font-weight:500}
+.why{display:grid;gap:14px}
+.why div{border-top:1px solid rgba(244,239,232,.2);padding-top:14px}
+.why b{font:600 22px "Cormorant Garamond",serif;display:block;color:#fff}
+.why span{color:#c6ccd5;font-size:15px}
+@media(max-width:820px){.book{grid-template-columns:1fr}}
+/* avis */
+.revs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px;margin-top:30px}
+.rev{margin:0;background:var(--card);border-radius:20px;padding:22px;border:1px solid var(--line)}
+.rev p{font:500 21px/1.35 "Cormorant Garamond",serif;margin:8px 0 12px}
+.rev b{font-size:14px;color:var(--mute);font-weight:500}
+.stars{color:var(--gold);letter-spacing:2px}
+/* infos */
+.info{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.info img{border-radius:20px;width:100%;max-height:520px;object-fit:cover}
+.hours{width:100%;border-collapse:collapse;margin-top:14px;font-size:16px}
+.hours td{padding:10px 0;border-bottom:1px solid var(--line)}.hours td+td{text-align:right;font-weight:600;white-space:nowrap}
+.hours .off td+td{color:var(--mute);font-weight:400}.hours .today td{color:var(--blue)}
+.contact{display:grid;gap:8px;margin-top:20px}.contact a{text-decoration:none}
+.shop{margin-top:22px;background:var(--sky);border-radius:18px;padding:18px}
+.shop b{font:600 22px "Cormorant Garamond",serif}
+@media(max-width:760px){.info{grid-template-columns:1fr}}
+footer{border-top:1px solid var(--line);padding:30px 0;text-align:center;color:var(--mute);font-size:14px}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:none;grid-template-columns:1fr 1.4fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(251,248,244,.96);border-top:1px solid var(--line)}
+.bar a{min-height:50px;border-radius:999px;display:grid;place-items:center;text-decoration:none;font-weight:600;border:1px solid var(--ink)}
+.bar a.d{background:var(--ink);color:#fff}
+@media(max-width:880px){.bar{display:grid}}
+@media(min-width:881px){body{padding-bottom:0}}
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .7s,transform .7s}.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="demo">Maquette de démonstration privée, non publiée</div>
+<header><div class="wrap nav">
+  <a class="logo" href="#top" aria-label="Angel's Beauty, accueil"><svg viewBox="0 0 46 26" aria-hidden="true"><path fill="currentColor" d="M22 24C16 14 9 6 0 3c4 6 6 9 10 11-3 0-5-1-7-2 3 5 8 8 19 12zm2 0c6-10 13-18 22-21-4 6-6 9-10 11 3 0 5-1 7-2-3 5-8 8-19 12z"/></svg><b>ANGEL'S BEAUTY</b></a>
+  <nav class="links"><a href="#laser">Épilation définitive</a><a href="#soins">Soins</a><a href="#energie">Bien-être</a><a href="#avis">Avis</a><a href="#infos">Infos</a></nav>
+  <a class="btn dk" href="#rdv">Prendre rendez-vous</a>
+</div></header>
+
+<main id="top">
+<section class="wrap hero">
+  <div>
+    <h1>Un cocon de douceur <em>pour prendre soin de vous</em></h1>
+    <p>Centre d'épilation définitive et institut de beauté à Schaerbeek depuis plus de 15 ans. Laser IPL, soins du visage, massages et bien-être, femme et homme.</p>
+    <div class="ctas"><a class="btn dk" href="#rdv">Prendre rendez-vous</a><a class="btn" href="#laser">Évaluation laser gratuite</a></div>
+    <div class="proof"><div><b>4,9 ★</b><span>74 avis vérifiés Salonkee</span></div><div><b>4,7 ★</b><span>151 avis Google</span></div><div><b>15 ans</b><span>d'expérience en épilation</span></div></div>
+  </div>
+  <div class="arch reveal">
+    <img src="img/fresque.jpg" alt="La cabine d'Angel's Beauty et sa fresque d'anges" fetchpriority="high">
+    <div class="note"><b>«&nbsp;Un petit cocon de paix&nbsp;»</b><span>Juliette, cliente depuis 8 ans</span></div>
+  </div>
+</section>
+
+<section class="band laser" id="laser"><div class="wrap">
+  <h2>Épilation définitive <em>IPL</em></h2>
+  <p class="lead">Femme et homme, toutes zones. Un résultat durable, des séances rapides et réalisées avec soin. La première évaluation est offerte.</p>
+  <div class="lgrid">
+    <img src="img/laser.jpg" alt="Épilation définitive" loading="lazy">
+    <div>
+      <div class="packs" id="packs"></div>
+      <div class="zones" id="zones"></div>
+      <div class="free">✦ <b>Évaluation gratuite</b> : nous analysons votre peau et votre pilosité avant de commencer, sans engagement.</div>
+    </div>
+  </div>
+</div></section>
+
+<section class="band" id="soins" style="padding-top:20px"><div class="wrap">
+  <h2>Nos <em>soins</em></h2>
+  <p class="lead">Tous les tarifs, clairement. Choisissez une catégorie.</p>
+  <div class="tabs" role="tablist" id="tabs"></div>
+  <div class="list" id="list" role="tabpanel"></div>
+</div></section>
+
+<section class="band" id="energie" style="background:var(--bg2)"><div class="wrap ener">
+  <img class="reveal" src="img/sunay.jpg" alt="Sunay, maître Reiki" loading="lazy">
+  <div>
+    <h2>Énergie <em>&amp; bien-être</em></h2>
+    <p class="lead">Sunay, maître Reiki, vous accompagne pour relâcher les tensions, apaiser le mental et retrouver une profonde sérénité. Une parenthèse hors du temps.</p>
+    <ul>
+      <li><span>Reiki <small style="color:var(--mute)">· 90 min</small></span><b>80 €</b></li>
+      <li><span>Réflexologie plantaire</span><b>70 €</b></li>
+      <li><span>Massage anti-stress</span><b>70 €</b></li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="band resa" id="rdv"><div class="wrap">
+  <h2>Réservez <em>en 1 minute</em></h2>
+  <p class="lead">Choisissez votre soin et votre créneau. Un petit acompte garantit votre rendez-vous : il est déduit du prix le jour J.</p>
+  <div class="book">
+    <form class="steps" id="bk" novalidate>
+      <div class="st">1. Votre soin</div>
+      <label>Prestation<select id="svc"></select></label>
+      <div class="st">2. Votre créneau</div>
+      <div class="days" id="days"></div>
+      <div class="slots" id="slots"></div>
+      <div class="st">3. Vos coordonnées</div>
+      <div class="two"><label>Prénom<input id="fn" autocomplete="given-name"></label><label>Téléphone<input id="tel" type="tel" autocomplete="tel"></label></div>
+      <div class="sum" id="sum"></div>
+      <button class="btn dk" type="submit">Confirmer et payer l'acompte</button>
+      <div class="done" id="done" role="status"></div>
+    </form>
+    <div class="why">
+      <div><b>Votre créneau est garanti</b><span>Fini les rendez-vous pris pour rien : l'acompte réserve votre place, rien que pour vous.</span></div>
+      <div><b>Rappel la veille</b><span>Un SMS vous rappelle votre rendez-vous la veille. Annulation gratuite jusqu'à 48 h avant.</span></div>
+      <div><b>Déduit le jour J</b><span>L'acompte n'est pas un supplément : il est retiré du prix de votre soin.</span></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="band" id="avis"><div class="wrap">
+  <h2>Elles <em>en parlent</em></h2>
+  <div class="revs">
+    <figure class="rev reveal"><div class="stars">★★★★★</div><p>«&nbsp;On a l'impression d'être dans un petit cocon de paix et de sécurité.&nbsp;»</p><b>Juliette, Google</b></figure>
+    <figure class="rev reveal"><div class="stars">★★★★★</div><p>«&nbsp;Les séances d'épilation au laser sont efficaces et réalisées avec soin.&nbsp;»</p><b>Marcos C., Google</b></figure>
+    <figure class="rev reveal"><div class="stars">★★★★★</div><p>«&nbsp;L'accueil est toujours chaleureux, le personnel est très gentil, professionnel et à l'écoute.&nbsp;»</p><b>Vildan, avis vérifié Salonkee</b></figure>
+    <figure class="rev reveal"><div class="stars">★★★★★</div><p>«&nbsp;Cliente depuis plus de 10 ans. Salon à recommander !&nbsp;»</p><b>Christel Maria, avis vérifié Salonkee</b></figure>
+  </div>
+</div></section>
+
+<section class="band" id="infos" style="background:var(--bg2)"><div class="wrap info">
+  <img src="img/facade.jpg" alt="La façade d'Angel's Beauty, chaussée de Louvain 507" loading="lazy">
+  <div>
+    <h2>Nous <em>trouver</em></h2>
+    <table class="hours" id="hours"></table>
+    <div class="contact">
+      <a href="https://www.google.com/maps/search/?api=1&query=Angels%20Beauty%20Chauss%C3%A9e%20de%20Louvain%20507%201030%20Schaerbeek">📍 Chaussée de Louvain 507, 1030 Schaerbeek</a>
+      <a href="tel:+3227339733">📞 02 733 97 33</a>
+      <a href="https://www.instagram.com/angelsbeauty_belgium/">Instagram : @angelsbeauty_belgium</a>
+    </div>
+    <div class="shop"><b>La boutique SUN&amp;AY</b><br><span style="color:var(--mute)">Des vêtements colorés et des pièces choisies, à découvrir au salon.</span></div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">Angel's Beauty · Centre d'épilation définitive et institut de beauté · Chaussée de Louvain 507, 1030 Schaerbeek</div></footer>
+<nav class="bar" aria-label="Actions rapides"><a href="tel:+3227339733">Appeler</a><a class="d" href="#rdv">Prendre rendez-vous</a></nav>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const P=[["Zone 2","Bikini + aisselles",60],["Zone 2","Bikini + fessier",60],["Zone 3","Bikini + aisselles + demi-jambes",80],["Zone 4","Bikini + aisselles + demi-jambes + demi-bras",100],["Zone 4","Bikini + aisselles + demi-jambes + visage",120],["Zone 5","Pack corps complet",150,1]];
+document.getElementById('packs').innerHTML=P.map(([z,d,p,t])=>`<div class="pack${t?' top':''}"><small>${z}${t?' · le plus complet':''}</small><h3>${esc(d)}</h3><div class="px">${p} €</div></div>`).join('');
+const Z=[["Lèvre supérieure",20],["Aisselles",25],["Cou",30],["Nuque",30],["Fessier",35],["Bikini",40],["Visage",40],["Bras",40],["Demi-jambes",40],["Demi-dos",40],["Épaules",40],["Abdomen",50],["Dos complet",50],["Torse",50],["Jambes complètes",60]];
+document.getElementById('zones').innerHTML=Z.map(([n,p])=>`<span>${n}<b>${p} €</b></span>`).join('');
+const S={
+"Visage":[["Soin hydratant Aqua Phyt's",80],["Soin anti-âge",85],["Soin équilibre purifiant",75],["Soin équilibre nourrissant",75],["Rituel modelage",35],["Carbon peeling laser",90],["Photorajeunissement",90]],
+"Massages":[["Massage anti-stress",70],["Massage aux pierres, corps",70],["Massage drainant corps","60 min",70],["Délice du dos",50],["Massage anti-cellulite","40 min",50],["Soin jambes lourdes","30 min",40],["Massage drainant jambes","30 min",35],["Massage aux pierres, dos",35],["Massage visage et nuque",35],["Massage dos anti-stress",35],["Massage drainant visage",30]],
+"Cire":[["Pack Essentielle","Bikini + fessier",25],["Pack Confort","Jambes, bikini échancré, aisselles",40],["Pack Premium","Jambes, bikini intégral, aisselles",45],["Pack Élégance","Jambes, bikini, aisselles, demi-bras",50],["Pack Prestige","Jambes, bikini, aisselles, bras",60],["Pack Full Body",60],["Jambes complètes",25],["Bikini intégral",25],["Bikini échancré",20],["Visage complet",20],["Demi-jambes",15],["Aisselles",10],["Sourcils",10],["Lèvre sup. et menton",10]],
+"Regard":[["Sourcils, tracé et entretien",10],["Teinture cils",10],["Teinture sourcils",10]],
+"Silhouette":[["Lipocavitation","Ultrasons corps",60]],
+"Homme":[["Torse (cire)",30],["Jambes complètes (cire)",30],["Dos (cire)",25],["Bras complets (cire)",25],["Demi-jambes (cire)",20]]
+};
+const keys=Object.keys(S),tabs=document.getElementById('tabs'),list=document.getElementById('list');
+tabs.innerHTML=keys.map((k,i)=>`<button role="tab" aria-selected="${i===0}">${k}</button>`).join('');
+const show=i=>{[...tabs.children].forEach((b,j)=>b.setAttribute('aria-selected',j===i));list.innerHTML=S[keys[i]].map(r=>{const n=r[0],d=r.length===3?r[1]:'',p=r[r.length-1];return `<div class="row"><span>${esc(n)}${d?`<small>${esc(d)}</small>`:''}</span><b>${p} €</b></div>`}).join('')};
+tabs.addEventListener('click',e=>{const b=e.target.closest('button');if(b)show([...tabs.children].indexOf(b))});show(0);
+// réservation
+const opts=[["Évaluation laser gratuite",0],...P.map(([z,d,p])=>[`Laser ${z} : ${d}`,p]),...Z.map(([n,p])=>[`Laser ${n}`,p]),...Object.values(S).flat().map(r=>[r[0],r[r.length-1]])];
+const svc=document.getElementById('svc');svc.innerHTML=opts.map(([n,p],i)=>`<option value="${i}">${esc(n)}${p?` · ${p} €`:''}</option>`).join('');svc.value='1';
+const days=document.getElementById('days'),slots=document.getElementById('slots');let D=[],di=0,si=null;
+for(let d=new Date(),k=0;D.length<10&&k<20;k++){const x=new Date(d);x.setDate(d.getDate()+k+1);const w=x.getDay();if(w!==0&&w!==1)D.push(x)}
+days.innerHTML=D.map((x,i)=>`<button type="button" aria-pressed="${i===0}"><small>${x.toLocaleDateString('fr-BE',{weekday:'short'})}</small><b>${x.getDate()}</b></button>`).join('');
+const busy=i=>[1,4,6,9,13].map(n=>(n+i)%15);
+const drawSlots=()=>{const b=busy(di);let h='';for(let k=0;k<15;k++){const m=600+k*30;if(b.includes(k))continue;h+=`<button type="button" data-k="${k}" aria-pressed="${si===k}">${Math.floor(m/60)}:${String(m%60).padStart(2,'0')}</button>`}slots.innerHTML=h};
+const sum=()=>{const [n,p]=opts[svc.value];const ac=p?Math.max(10,Math.round(p*.2)):0;const t=si===null?'choisissez un horaire':`${D[di].toLocaleDateString('fr-BE',{weekday:'long',day:'numeric',month:'long'})} à ${Math.floor((600+si*30)/60)}:${String((600+si*30)%60).padStart(2,'0')}`;
+document.getElementById('sum').innerHTML=`<div><span>${esc(n)}</span><b>${p?p+' €':'offerte'}</b></div><div><span>Rendez-vous</span><span>${t}</span></div><div><span>Acompte à payer maintenant</span><b>${ac} €</b></div>`;return {n,ac,t}};
+days.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;di=[...days.children].indexOf(b);[...days.children].forEach((x,i)=>x.setAttribute('aria-pressed',i===di));si=null;drawSlots();sum()});
+slots.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;si=+b.dataset.k;[...slots.children].forEach(x=>x.setAttribute('aria-pressed',x===b));sum()});
+svc.addEventListener('change',sum);drawSlots();sum();
+document.getElementById('bk').addEventListener('submit',e=>{e.preventDefault();const r=sum();const d=document.getElementById('done');d.textContent=si===null?'Choisissez d\'abord un horaire.':`Merci ${document.getElementById('fn').value.trim()||''} ! Rendez-vous confirmé le ${r.t}. (Démo : aucun paiement ni réservation n'est envoyé.)`;d.style.display='block'});
+const H=[["Lundi","Fermé"],["Mardi","10:00 – 18:00"],["Mercredi","10:00 – 18:00"],["Jeudi","10:00 – 18:00"],["Vendredi","10:00 – 18:00"],["Samedi","10:00 – 18:00"],["Dimanche","Fermé"]];
+const td=(new Date().getDay()+6)%7;document.getElementById('hours').innerHTML=H.map(([d,h],i)=>`<tr class="${h==='Fermé'?'off ':''}${i===td?'today':''}"><td>${d}</td><td>${h}</td></tr>`).join('');
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+}
+</script>
+</body>
+</html>

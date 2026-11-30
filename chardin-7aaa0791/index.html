@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Chardin Gourmet Burgers</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/*
+VOICE: bistrot de quartier, direct, gourmand, un brin malicieux comme leur carte.
+IDEA: la carte papier de Chardin (titres en lettres détourées) posée sur une table en bois.
+PICTURE: les vrais burgers sur assiettes émaillées à liseré bleu, la terrasse sous les arbres.
+COLOUR and TYPE: papier crème, encre noire, bleu émail, kraft. Archivo Black + Archivo.
+LAYOUT: mobile d'abord, panier de commande à emporter et barre d'action fixe en bas.
+*/
+:root{--paper:#f6f1e7;--paper2:#ece4d3;--ink:#16130f;--mute:#5d564c;--blue:#1d3a8f;--kraft:#c9a36b;--white:#fffdf8;--line:#d9cfbc}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 Archivo,system-ui,sans-serif;overflow-x:clip;padding-bottom:76px}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{margin:0;line-height:1.04;text-wrap:balance}
+.out{font-family:"Archivo Black",Archivo,sans-serif;color:transparent;-webkit-text-stroke:1.6px var(--ink);letter-spacing:.01em}
+h2{font:400 clamp(32px,5.4vw,52px)/1.02 "Archivo Black",sans-serif}
+.wrap{max-width:1200px;margin:0 auto;padding:0 max(5vw,18px)}
+.band{padding:clamp(56px,8vw,100px) 0}
+.lead{color:var(--mute);max-width:58ch;font-size:17px;margin:14px 0 0}
+.demo{background:var(--blue);color:#fff;text-align:center;font-size:13px;padding:6px 12px}
+header{position:sticky;top:0;z-index:20;background:rgba(246,241,231,.92);backdrop-filter:blur(8px);border-bottom:1.5px solid var(--ink)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;height:66px}
+.logo{text-decoration:none;display:grid;line-height:1}
+.logo b{font:400 25px "Archivo Black",sans-serif;letter-spacing:.02em}
+.logo small{font-size:10px;letter-spacing:.32em;color:var(--mute);margin-top:3px}
+.links{display:flex;gap:26px;font-weight:500}
+.links a{text-decoration:none}.links a:hover{color:var(--blue)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;font:700 15px Archivo,sans-serif;text-decoration:none;border:1.5px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer;white-space:nowrap}
+.btn.blk{background:var(--ink);color:var(--paper)}
+.btn.blu{background:var(--blue);border-color:var(--blue);color:#fff}
+.btn:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+@media(max-width:860px){.links,.nav .btn{display:none}}
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,60px);align-items:center;padding-block:clamp(28px,5vw,64px) clamp(40px,6vw,80px)}
+.hero h1{font:400 clamp(44px,6vw,80px)/.95 "Archivo Black",sans-serif}
+.hero h1 .out{display:block;-webkit-text-stroke-width:2px}
+.hero p{font-size:clamp(17px,2vw,19px);color:var(--mute);max-width:44ch;margin:20px 0 26px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.badges{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.badges span{border:1.5px solid var(--ink);border-radius:999px;padding:6px 14px;font-size:14px;font-weight:600;background:var(--white)}
+.shot{position:relative}
+.shot img{width:100%;aspect-ratio:1/1.03;object-fit:cover;border-radius:28px;border:1.5px solid var(--ink);box-shadow:10px 10px 0 var(--blue)}
+.tag{position:absolute;left:-12px;bottom:28px;background:var(--white);border:1.5px solid var(--ink);border-radius:16px;padding:12px 16px;max-width:240px;box-shadow:4px 4px 0 var(--ink)}
+.tag b{display:block;font:400 18px "Archivo Black",sans-serif}
+.tag span{font-size:14px;color:var(--mute)}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.shot{order:-1}.tag{left:10px}}
+/* promesse */
+.strip{background:var(--ink);color:var(--paper)}
+.prom{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.prom div{border-top:1.5px solid rgba(246,241,231,.35);padding-top:16px}
+.prom b{font:400 22px "Archivo Black",sans-serif;display:block;margin-bottom:6px}
+.prom span{color:#cfc6b6;font-size:15px}
+@media(max-width:760px){.prom{grid-template-columns:1fr;gap:18px}}
+/* carte */
+.mgrid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);margin-top:36px;align-items:start}
+.cat{margin-bottom:34px}
+.cat h3{font:400 26px "Archivo Black",sans-serif;color:transparent;-webkit-text-stroke:1.3px var(--ink);margin-bottom:4px}
+.cat>p{margin:0 0 12px;color:var(--mute);font-size:14px}
+.item{display:grid;grid-template-columns:1fr auto;gap:4px 14px;padding:14px 0;border-bottom:1px dashed var(--line);align-items:start}
+.item h4{margin:0;font-size:18px;font-weight:700}
+.item p{grid-column:1;margin:0;color:var(--mute);font-size:15px;line-height:1.45}
+.item .pr{grid-row:1;grid-column:2;font-weight:700;white-space:nowrap;font-size:17px}
+.add{grid-column:2;grid-row:2;justify-self:end;min-height:40px;min-width:40px;border-radius:999px;border:1.5px solid var(--ink);background:var(--white);font:700 14px Archivo,sans-serif;cursor:pointer;padding:0 14px}
+.add:active{background:var(--ink);color:var(--paper)}
+.side{position:sticky;top:90px;display:grid;gap:14px}
+.side img{border-radius:20px;border:1.5px solid var(--ink);aspect-ratio:4/5;object-fit:cover;width:100%}
+.mini{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.mini img{aspect-ratio:1}
+.small{background:var(--white);border:1.5px solid var(--ink);border-radius:18px;padding:16px 18px}
+.small h4{margin:0 0 8px;font:400 18px "Archivo Black",sans-serif}
+.small table{width:100%;border-collapse:collapse;font-size:15px}
+.small td{padding:4px 0}.small td+td{text-align:right;font-weight:600}
+@media(max-width:860px){.mgrid{grid-template-columns:1fr}.side{position:static;order:-1}.side>img{display:none}}
+/* galerie */
+.gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:230px;gap:12px;margin-top:34px}
+.gal img{width:100%;height:100%;object-fit:cover;border-radius:18px;border:1.5px solid var(--ink)}
+.gal .t{grid-row:span 2}.gal .w{grid-column:span 2}
+@media(max-width:760px){.gal{grid-template-columns:1fr 1fr;grid-auto-rows:160px}}
+/* avis */
+.avis{background:var(--paper2);border-block:1.5px solid var(--ink)}
+.rate{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.big{font:400 66px/1 "Archivo Black",sans-serif}
+.stars{color:var(--blue);font-size:22px;letter-spacing:2px}
+.revs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:16px;margin-top:28px}
+.rev{margin:0;background:var(--white);border:1.5px solid var(--ink);border-radius:20px;padding:22px;box-shadow:5px 5px 0 var(--ink)}
+.rev p{margin:8px 0 12px;font-size:17px}
+.rev b{font-size:14px;color:var(--mute);font-weight:600}
+/* infos */
+.info{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.hours{width:100%;border-collapse:collapse;margin-top:16px;font-size:17px}
+.hours td{padding:10px 0;border-bottom:1px dashed var(--line)}
+.hours td+td{text-align:right;font-weight:700;white-space:nowrap}
+.hours .off td+td{color:var(--mute);font-weight:500}
+.hours .today td{color:var(--blue)}
+.card{background:var(--white);border:1.5px solid var(--ink);border-radius:22px;padding:clamp(20px,3vw,30px)}
+.card a{display:block;padding:8px 0;text-decoration:none;font-size:17px}
+@media(max-width:760px){.info{grid-template-columns:1fr}}
+footer{border-top:1.5px solid var(--ink);padding:30px 0;text-align:center;color:var(--mute);font-size:14px}
+/* panier */
+.cartbtn{position:fixed;right:18px;bottom:92px;z-index:31;display:none;align-items:center;gap:10px;background:var(--blue);color:#fff;border:0;border-radius:999px;min-height:54px;padding:0 20px;font:700 16px Archivo,sans-serif;box-shadow:4px 4px 0 var(--ink);cursor:pointer}
+.cartbtn.on{display:inline-flex}
+@media(min-width:861px){.cartbtn{bottom:24px}}
+.drawer{position:fixed;inset:0;z-index:40;display:none;background:rgba(22,19,15,.5)}
+.drawer.open{display:block}
+.panel{position:absolute;right:0;top:0;bottom:0;width:min(420px,100%);background:var(--paper);border-left:1.5px solid var(--ink);padding:22px;display:flex;flex-direction:column;gap:14px;overflow:auto}
+.panel h3{font:400 26px "Archivo Black",sans-serif}
+.line{display:grid;grid-template-columns:1fr auto auto;gap:10px;align-items:center;border-bottom:1px dashed var(--line);padding:10px 0}
+.qty{display:flex;align-items:center;gap:8px}
+.qty button{width:36px;height:36px;border-radius:50%;border:1.5px solid var(--ink);background:var(--white);font-weight:700;cursor:pointer}
+.tot{display:flex;justify-content:space-between;font:400 22px "Archivo Black",sans-serif;margin-top:6px}
+label{display:grid;gap:6px;font-size:14px;color:var(--mute)}
+select,input{min-height:48px;border-radius:12px;border:1.5px solid var(--ink);background:var(--white);font:16px Archivo,sans-serif;padding:0 12px;color:var(--ink)}
+.x{align-self:flex-end;width:44px;height:44px;border-radius:50%;border:1.5px solid var(--ink);background:var(--white);font-size:20px;cursor:pointer}
+.okmsg{display:none;background:var(--white);border:1.5px solid var(--blue);border-radius:14px;padding:14px;color:var(--blue);font-weight:600}
+/* barre mobile */
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:none;grid-template-columns:repeat(3,1fr);gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--paper);border-top:1.5px solid var(--ink)}
+.bar a{min-height:50px;border-radius:14px;display:grid;place-items:center;text-decoration:none;font-weight:700;border:1.5px solid var(--ink)}
+.bar a.b{background:var(--ink);color:var(--paper)}
+@media(max-width:860px){.bar{display:grid}}
+@media(min-width:861px){body{padding-bottom:0}}
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .6s,transform .6s}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="demo">Maquette de démonstration privée, non publiée</div>
+<header><div class="wrap nav">
+  <a class="logo" href="#top"><b>CHARDIN</b><small>GOURMET BURGERS</small></a>
+  <nav class="links"><a href="#carte">La carte</a><a href="#terrasse">La terrasse</a><a href="#avis">Avis</a><a href="#infos">Infos</a></nav>
+  <a class="btn blk" href="#infos">Réserver</a>
+</div></header>
+
+<main id="top">
+<section class="wrap hero">
+  <div>
+    <h1>Le burger<span class="out">fait maison,</span>pour de vrai.</h1>
+    <p>Buns briochés de notre boulanger, steak Angus de notre artisan boucher, sauces et frites maison. À deux pas du square Plasky, en salle ou en terrasse sous les arbres.</p>
+    <div class="ctas"><a class="btn blu" href="#carte">Commander à emporter</a><a class="btn" href="#infos">Réserver une table</a></div>
+    <div class="badges"><span>★ 4,7 · 243 avis Google</span><span>Options végé</span><span>Terrasse</span></div>
+  </div>
+  <div class="shot reveal">
+    <img src="img/87.jpg" alt="Burger Chardin au cheddar vintage sur assiette émaillée" fetchpriority="high">
+    <div class="tag"><b>Truffe Chardin</b><span>Le burger dont tout le monde parle dans les avis. 18 €</span></div>
+  </div>
+</section>
+
+<section class="strip band" style="padding-block:44px"><div class="wrap prom">
+  <div><b>Tout est homemade</b><span>Sauces, frites, desserts : tout sort de notre cuisine ouverte, sauf le ketchup.</span></div>
+  <div><b>Angus 120 g</b><span>Viande hachée chez notre artisan boucher, buns briochés du boulanger du quartier.</span></div>
+  <div><b>Sans commission</b><span>Commandez ici et venez chercher : le prix de la carte, sans frais de plateforme.</span></div>
+</div></section>
+
+<section class="band" id="carte"><div class="wrap">
+  <h2>La <span class="out">carte</span></h2>
+  <p class="lead">Encore meilleur accompagné d'un side et d'une frite à partager. Touchez « Ajouter » pour préparer votre commande à emporter.</p>
+  <div class="mgrid">
+    <div id="menu"></div>
+    <aside class="side">
+      <img src="img/96.jpg" alt="Burger Classic fried chicken" loading="lazy">
+      <div class="mini"><img src="img/81.jpg" alt="Frites Chardin à la mayonnaise truffe et parmesan" loading="lazy"><img src="img/61.jpg" alt="Mousse au chocolat, citron confit et macadamia" loading="lazy"></div>
+      <div class="small"><h4>Extras</h4><table><tr><td>Steak haché ou fried chicken</td><td>3,50 €</td></tr><tr><td>Bacon</td><td>2,00 €</td></tr><tr><td>Cheddar ou confit d'oignon</td><td>1,50 €</td></tr><tr><td>Oignons frits</td><td>1,00 €</td></tr></table></div>
+      <div class="small"><h4>Sauces maison</h4><table><tr><td>Mayonnaise, BXL-NY, ketchup</td><td>1,50 €</td></tr><tr><td>BBQ, mayo truffe, teriyaki</td><td>2,00 €</td></tr></table></div>
+    </aside>
+  </div>
+</div></section>
+
+<section class="band" id="terrasse" style="padding-top:0"><div class="wrap">
+  <h2>Une terrasse <span class="out">sous les arbres</span></h2>
+  <p class="lead">Avenue Emile Max, côté square Plasky : grandes tables en bois à l'intérieur, cuisine ouverte, et une terrasse au vert dès les beaux jours.</p>
+  <div class="gal">
+    <img class="t reveal" src="img/9.jpg" alt="La terrasse sous les arbres" loading="lazy">
+    <img class="w reveal" src="img/100.jpg" alt="La cuisine ouverte" loading="lazy">
+    <img class="t reveal" src="img/7.jpg" alt="La façade de Chardin le soir" loading="lazy">
+    <img class="reveal" src="img/94.jpg" alt="Burger et frites Chardin" loading="lazy">
+    <img class="reveal" src="img/99.jpg" alt="La salle et ses tables en bois" loading="lazy">
+  </div>
+</div></section>
+
+<section class="band avis" id="avis"><div class="wrap">
+  <div class="rate"><div class="big">4,7</div><div><div class="stars" aria-label="4,7 étoiles sur 5">★★★★★</div><div style="color:var(--mute)">243 avis sur Google</div></div></div>
+  <div class="revs">
+    <figure class="rev reveal"><div class="stars">★★★★★</div><p>« Ce sont clairement des burgers haut de gamme avec des produits de qualité. Le burger à la truffe est vraiment délicieux. »</p><b>Valentin S., Google</b></figure>
+    <figure class="rev reveal"><div class="stars">★★★★★</div><p>« Excellente adresse pour déguster un burger avec des produits frais. »</p><b>Jérémie D., Google</b></figure>
+    <figure class="rev reveal"><div class="stars">★★★★★</div><p>« Les hamburgers à la truffe accompagnés de frites nous ont bien plu. La mousse au chocolat : très bonne. »</p><b>Laurence R., Google</b></figure>
+  </div>
+</div></section>
+
+<section class="band" id="infos"><div class="wrap info">
+  <div>
+    <h2>Horaires</h2>
+    <table class="hours" id="hours"></table>
+  </div>
+  <div class="card">
+    <h2 style="font-size:clamp(28px,4vw,38px)">Réserver ou venir</h2>
+    <p class="lead" style="margin-bottom:14px">Réservation en ligne en 30 secondes, ou par téléphone.</p>
+    <a class="btn blk" style="display:flex;margin-bottom:10px" href="https://book.chardinburger.be/">Réserver une table en ligne</a>
+    <a href="tel:+3223322212">📞 02 332 22 12</a>
+    <a href="https://www.google.com/maps/search/?api=1&query=Chardin%20Gourmet%20burgers%20Avenue%20Emile%20Max%2091%201030%20Schaerbeek">📍 Avenue Emile Max 91, 1030 Schaerbeek</a>
+    <a href="mailto:Chardin.max@gmail.com">✉️ Chardin.max@gmail.com</a>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap"><b style="font-family:'Archivo Black';color:var(--ink)">CHARDIN</b> · Gourmet burgers · Avenue Emile Max 91, 1030 Schaerbeek · 02 332 22 12</div></footer>
+
+<button class="cartbtn" id="cartbtn" type="button">🛍️ <span id="cc">0</span> · <span id="ct">0,00 €</span></button>
+<div class="drawer" id="drawer" aria-hidden="true"><div class="panel" role="dialog" aria-modal="true" aria-labelledby="ptitle">
+  <button class="x" id="close" type="button" aria-label="Fermer">×</button>
+  <h3 id="ptitle">Votre commande</h3>
+  <div id="lines"></div>
+  <div class="tot"><span>Total</span><span id="tt">0,00 €</span></div>
+  <label>Retrait à<select id="slot"></select></label>
+  <label>Prénom<input id="nm" autocomplete="given-name"></label>
+  <label>Téléphone<input id="ph" type="tel" autocomplete="tel"></label>
+  <button class="btn blu" id="send" type="button">Envoyer la commande</button>
+  <div class="okmsg" id="okmsg" role="status"></div>
+</div></div>
+
+<nav class="bar" aria-label="Actions rapides"><a href="tel:+3223322212">Appeler</a><a class="b" href="#carte">Commander</a><a href="https://book.chardinburger.be/">Réserver</a></nav>
+
+<script>
+{
+const C=[
+["À partager","Des bonnes choses à partager, ou pas.",[["Houmous","Purée de pois chiches, tahini et mélange d'épices",8],["Légumes grillés","Légumes frais sautés à l'huile d'olive",8],["Fried chicken","Poulet fermier mariné et extra croustillant, sauce au choix",9]]],
+["Nos burgers","Buns briochés de notre boulanger, steak haché Angus 120 g de notre artisan boucher.",[["Bruxelles – New York","Steak haché Angus, cheddar vintage anglais, confit d'oignon, salade, sauce BXL-NY",15],["Bacon dream","Steak Angus, cheddar vintage, bacon, confit d'oignon, oignons frits, salade, sauce BBQ",16],["Truffe Chardin","Steak Angus, cheddar vintage, bacon, salade, oignons frits, mayonnaise à la truffe",18],["Bruxelles – Tokyo","Filet de poulet fermier pané, radis daikon mariné, chou, sauce teriyaki",17],["Classic fried chicken","Filet de poulet fermier pané, pickles, salade, sauce BXL-NY",16]]],
+["Nos (meat) burgers","Les mêmes bons ingrédients, sans la viande animale.",[["Hey you!","Steak végé, cheddar vintage anglais, confit d'oignon, salade, sauce BXL-NY",16],["Veg dream","Falafel, légumes grillés, houmous, oignons rouges, amandes, sirop de dattes",16]]],
+["Frites","Classiques ou façon Chardin.",[["Fraîches","Avec mayonnaise ou ketchup",4],["Chardin","Mayonnaise maison à la truffe, parmesan et piment d'Espelette",6],["Jalapeños","Mayonnaise, cheddar, jalapeños",6],["Salade","Assaisonnement selon la saison",4.5]]],
+["Desserts","Faits maison.",[["Panna cotta basilic","Compotée de rhubarbe et pomme",null],["Crème brûlée","Crème catalane à la vanille de Madagascar",null],["Mousse chocolat","Citron confit et noix de macadamia",null]]]
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const eur=n=>n.toFixed(2).replace('.',',')+' €';
+document.getElementById('menu').innerHTML=C.map(([t,s,items],ci)=>`<div class="cat"><h3>${esc(t)}</h3><p>${esc(s)}</p>${items.map(([n,d,p],ii)=>`<div class="item"><h4>${esc(n)}</h4><span class="pr">${p?eur(p):'prix en salle'}</span><p>${esc(d)}</p>${p?`<button class="add" type="button" data-k="${ci}-${ii}">Ajouter</button>`:''}</div>`).join('')}</div>`).join('');
+const cart={};
+const find=k=>{const [a,b]=k.split('-').map(Number);return C[a][2][b]};
+const cartbtn=document.getElementById('cartbtn'),drawer=document.getElementById('drawer');
+const render=()=>{let n=0,t=0;const keys=Object.keys(cart).filter(k=>cart[k]>0);
+document.getElementById('lines').innerHTML=keys.length?keys.map(k=>{const [nm,,p]=find(k);n+=cart[k];t+=cart[k]*p;return `<div class="line"><span>${esc(nm)}</span><span class="qty"><button type="button" data-m="${k}" aria-label="Retirer">−</button>${cart[k]}<button type="button" data-p="${k}" aria-label="Ajouter">+</button></span><b>${eur(cart[k]*p)}</b></div>`}).join(''):'<p style="color:var(--mute)">Votre panier est vide.</p>';
+document.getElementById('cc').textContent=n;document.getElementById('ct').textContent=eur(t);document.getElementById('tt').textContent=eur(t);cartbtn.classList.toggle('on',n>0)};
+document.getElementById('menu').addEventListener('click',e=>{const b=e.target.closest('.add');if(!b)return;cart[b.dataset.k]=(cart[b.dataset.k]||0)+1;b.textContent='Ajouté ✓';setTimeout(()=>b.textContent='Ajouter',900);render()});
+document.getElementById('lines').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.p)cart[b.dataset.p]++;if(b.dataset.m)cart[b.dataset.m]--;render()});
+const open=()=>{drawer.classList.add('open');drawer.setAttribute('aria-hidden','false');document.getElementById('close').focus()};
+const close=()=>{drawer.classList.remove('open');drawer.setAttribute('aria-hidden','true')};
+cartbtn.addEventListener('click',open);document.getElementById('close').addEventListener('click',close);
+drawer.addEventListener('click',e=>{if(e.target===drawer)close()});document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+let sl='';for(let m=18*60+15;m<=22*60;m+=15)sl+=`<option>${Math.floor(m/60)}:${String(m%60).padStart(2,'0')}</option>`;document.getElementById('slot').innerHTML=sl;
+document.getElementById('send').addEventListener('click',()=>{const nm=document.getElementById('nm').value.trim()||'Merci';const o=document.getElementById('okmsg');o.textContent=`${nm}, votre commande sera prête à ${document.getElementById('slot').value}. (Démo : aucune commande n'est envoyée.)`;o.style.display='block'});
+const H=[["Lundi","Fermé"],["Mardi","18:00 – 22:00"],["Mercredi","18:00 – 22:00"],["Jeudi","18:00 – 22:00"],["Vendredi","18:00 – 23:00"],["Samedi","18:00 – 23:00"],["Dimanche","Fermé"]];
+const td=(new Date().getDay()+6)%7;
+document.getElementById('hours').innerHTML=H.map(([d,h],i)=>`<tr class="${h==='Fermé'?'off ':''}${i===td?'today':''}"><td>${d}</td><td>${h}</td></tr>`).join('');
+render();
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+}
+</script>
+</body>
+</html>
