@@ -1,0 +1,1 @@
+{"name": "Pizzeria Merveillosa", "short_name": "Merveillosa", "start_url": "./", "display": "browser", "background_color": "#fbf5ea", "theme_color": "#1d5a39", "icons": [{"src": "apple-touch-icon.png", "sizes": "180x180", "type": "image/png"}, {"src": "favicon.svg", "sizes": "any", "type": "image/svg+xml"}]}
