@@ -1,0 +1,1 @@
+{"name": "Un Posto al Sole", "short_name": "Posto al Sole", "start_url": "./", "display": "browser", "background_color": "#f6efe3", "theme_color": "#2a1c15", "icons": [{"src": "apple-touch-icon.png", "sizes": "180x180", "type": "image/png"}, {"src": "favicon.svg", "sizes": "any", "type": "image/svg+xml"}]}
