@@ -1,0 +1,1 @@
+{"name": "Le Saint Georges", "short_name": "St Georges", "start_url": "./", "display": "browser", "background_color": "#f6f3ec", "theme_color": "#14224d", "icons": [{"src": "apple-touch-icon.png", "sizes": "180x180", "type": "image/png"}, {"src": "favicon.svg", "sizes": "any", "type": "image/svg+xml"}]}
