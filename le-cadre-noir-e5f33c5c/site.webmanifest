@@ -1,0 +1,1 @@
+{"name": "Le Cadre Noir", "short_name": "Cadre Noir", "start_url": "./", "display": "browser", "background_color": "#f3ede2", "theme_color": "#111111", "icons": [{"src": "apple-touch-icon.png", "sizes": "180x180", "type": "image/png"}, {"src": "favicon.svg", "sizes": "any", "type": "image/svg+xml"}]}
