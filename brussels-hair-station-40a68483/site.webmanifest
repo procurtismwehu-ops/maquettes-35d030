@@ -1,0 +1,1 @@
+{"name": "Brussels Hair Station", "short_name": "Hair Station", "start_url": "./", "display": "browser", "background_color": "#f2efe8", "theme_color": "#121212", "icons": [{"src": "apple-touch-icon.png", "sizes": "180x180", "type": "image/png"}, {"src": "favicon.svg", "sizes": "any", "type": "image/svg+xml"}]}
