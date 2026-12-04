@@ -1,0 +1,1 @@
+{"name": "Sérénissime Esthetic", "short_name": "Sérénissime", "start_url": "./", "display": "browser", "background_color": "#f8f3ee", "theme_color": "#2d2229", "icons": [{"src": "apple-touch-icon.png", "sizes": "180x180", "type": "image/png"}, {"src": "favicon.svg", "sizes": "any", "type": "image/svg+xml"}]}
