@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Le Royal 2, table syrienne et libanaise</title>
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="theme-color" content="#07060a">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="page.css">
+</head>
+<body class="intro">
+<div id="plateau" aria-hidden="true">
+  <div id="cadre"><video id="table" src="table.mp4" poster="table.jpg" muted loop playsinline preload="auto"></video></div>
+  <canvas id="film"></canvas>
+  <div id="ombre"></div>
+  <video id="feu" src="feu.mp4" muted loop playsinline preload="auto"></video>
+  <div id="lueur"></div>
+  <canvas id="braises"></canvas>
+  <div id="noir"></div>
+</div>
+
+<header id="haut">
+  <a class="marque" href="#accueil"><b>Le Royal 2</b><span lang="ar" dir="rtl">الملكي</span></a>
+  <nav><button class="lien" type="button" data-ouvre="carte">La carte</button><a class="appel" href="tel:+32497999555">0497 99 95 55</a></nav>
+</header>
+
+<main>
+  <section class="moment" id="accueil" data-de="-1" data-a=".12">
+    <div><h1>Ici, le plat arrive en&nbsp;flammes.</h1>
+    <p>Restaurant syrien et libanais, chaussée de Louvain 448 à Schaerbeek.</p></div>
+    <div class="actions"><button class="b plein" type="button" data-ouvre="resa">Réserver une table</button><button class="b" type="button" data-ouvre="carte">Voir la carte</button></div>
+  </section>
+  <section class="moment" data-de=".345" data-a=".535">
+    <div><h2>D’abord, la&nbsp;braise.</h2>
+    <p>Kofta, agneau, poulet. On grille au feu, et on sert au poids pour toute la table.</p></div>
+    <dl><div><dt>Grillade mixte, le demi-kilo</dt><dd>30&nbsp;€</dd></div><div><dt>Grillade mixte, le kilo</dt><dd>50&nbsp;€</dd></div></dl>
+  </section>
+  <section class="moment" data-de=".655" data-a=".835">
+    <div><h2>Ensuite, faites de la&nbsp;place.</h2>
+    <p>Les mezze, les salades, les brochettes et les desserts, tout au milieu.</p></div>
+    <dl><div><dt>Formule Royale, pour 2</dt><dd>65&nbsp;€</dd></div><div><dt>Formule Gold, pour 3</dt><dd>120&nbsp;€</dd></div></dl>
+  </section>
+  <section class="moment" data-de=".955" data-a="1.075">
+    <div><h2>Certains viennent de&nbsp;Liège.</h2>
+    <p>«&nbsp;Nous faisons spécialement la route depuis Liège uniquement pour venir manger au Royal&nbsp;2&nbsp;[…]&nbsp;» Ibtissam H., avis Google.</p></div>
+    <dl><div><dt>Note Google, sur 5</dt><dd>4,7</dd></div><div><dt>Avis, au 26 décembre 2026</dt><dd>554</dd></div></dl>
+  </section>
+  <section class="moment" id="fin" data-de="1.155" data-a="2">
+    <div><h2>Ouvert jusqu’à 3&nbsp;h&nbsp;30.</h2>
+    <p>Du mercredi au dimanche, dès 11&nbsp;h&nbsp;30. Le lundi de 12&nbsp;h à minuit, le mardi de 12&nbsp;h à 23&nbsp;h&nbsp;30. Chaussée de Louvain 448, 1030 Schaerbeek.</p><small>Concept réalisé spontanément, sans lien avec le restaurant. Film et images d’illustration, créés à partir de photos du lieu. <a href="https://leroyal2.be/" target="_blank" rel="noopener">Site actuel du Royal 2</a></small></div>
+    <div class="actions"><button class="b plein" type="button" data-ouvre="resa">Réserver une table</button><a class="b" href="https://www.google.com/maps/search/?api=1&query=Le+Royal+2+Chauss%C3%A9e+de+Louvain+448+1030+Schaerbeek" target="_blank" rel="noopener">Itinéraire</a><button class="b" id="revoir" type="button">Revoir le film</button></div>
+  </section>
+</main>
+
+<dialog id="carte" aria-labelledby="tc"><div class="tete"><h2 id="tc">La carte</h2><button class="b" type="button" data-ferme>Fermer</button></div>
+  <div class="onglets" role="tablist" aria-label="Catégories"></div><ul class="plats" role="tabpanel"></ul>
+  <p class="note">Prix en euros, relevés sur la fiche Google du restaurant le 26 décembre 2026.</p></dialog>
+<dialog id="resa" aria-labelledby="tr"><div class="tete"><h2 id="tr">Votre table</h2><button class="b" type="button" data-ferme>Fermer</button></div>
+  <img src="facade.jpg" width="720" height="405" alt="La façade du Royal 2, chaussée de Louvain, le soir">
+  <form><div class="deux"><label>Jour<input type="date" name="jour" required></label><label>Heure<select name="heure"></select></label></div>
+  <label>Combien serez-vous ?<select name="nb"></select></label>
+  <div class="deux"><label>Nom<input name="nom" autocomplete="name" required></label><label>Téléphone<input name="tel" type="tel" autocomplete="tel" required></label></div>
+  <button class="b plein" type="submit">Réserver cette table</button>
+  <p class="note">Site de démonstration : le formulaire n’envoie rien au restaurant.</p></form>
+  <div class="merci" role="status" hidden></div></dialog>
+
+<video id="intro" src="intro.mp4" poster="intro.jpg" muted playsinline autoplay preload="auto"></video>
+<button class="b" id="son" type="button" aria-pressed="false">Activer le son</button>
+<button class="b" id="passer" type="button">Passer l’intro</button>
+<div id="meche" aria-hidden="true"><i></i></div>
+<script src="page.js"></script>
+</body>
+</html>
