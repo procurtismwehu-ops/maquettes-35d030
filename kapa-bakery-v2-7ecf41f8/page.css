@@ -8,7 +8,7 @@ a{color:inherit}ul{list-style:none;padding:0}h1,h2,h3{font-weight:700;line-heigh
 .cache{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 #haut{position:fixed;z-index:5;inset:0 0 auto;display:flex;align-items:center;gap:28px;padding:calc(12px + env(safe-area-inset-top)) var(--m) 12px;transition:color .2s}
 #haut.clair{color:#fff}#haut.plein{background:#eef2f7fd}
-.marque{margin-right:auto;font-size:30px;font-weight:700;letter-spacing:-.05em;text-decoration:none;min-height:44px;display:flex;align-items:center;opacity:0}.passe .marque{opacity:1}
+.marque{margin-right:auto;width:75px;height:52px;background:currentColor;-webkit-mask:url(img/logo.webp) left/contain no-repeat;mask:url(img/logo.webp) left/contain no-repeat;opacity:0}.passe .marque{opacity:1}
 nav{display:flex;gap:26px}nav a{min-height:44px;display:flex;align-items:center;text-decoration:none;font-weight:500}nav a:hover{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px}
 .b{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 20px;border:2px solid currentColor;border-radius:10px;font:600 17px/1 Familjen,sans-serif;text-decoration:none;background:none;color:inherit;cursor:pointer}
 .b.plein{background:var(--soleil);border-color:var(--soleil);color:var(--fonce)}.b:hover{background:var(--fonce);border-color:var(--fonce);color:#fff}
@@ -55,7 +55,7 @@ details{border-bottom:1px solid #10264f33;max-width:920px}summary{cursor:pointer
 .quand{display:flex;gap:10px;margin:12px 0}.quand label{flex:1;font-size:15px}select{display:block;width:100%;height:48px;margin-top:4px;border:0;border-radius:10px;padding:0 10px;font:600 17px/1 Familjen,sans-serif;background:#fff;color:var(--fonce)}#envoyer{width:100%}
 @media(min-width:800px){.nom{font-size:min(26vw,54svh)}#pate h1{top:19svh;left:12vw}.mots{top:auto;bottom:128px;left:auto;right:13vw;font-size:4vw;text-align:right}.etal{grid-template-columns:1fr 1fr;gap:64px;align-items:center}.etal img{aspect-ratio:1}#images{grid-template-columns:repeat(3,1fr)}
 .dit{width:48%;padding-top:24svh}.dit h2{font-size:clamp(56px,7.4vw,140px)}#roue{left:auto;right:-22svh;top:-6svh;width:112svh;translate:0 0}.geste{left:auto;right:40svh}
-#venir picture img{height:100svh}.infos{position:absolute;left:var(--m);bottom:40px;width:460px;padding:26px;background:var(--fonce);border-radius:14px}.infos .etat i{width:28px;height:44px}.infos h2{font-size:40px}}
+#venir picture img{height:100svh;object-position:50% 12%}.infos{position:absolute;left:var(--m);bottom:40px;width:460px;padding:26px;background:var(--fonce);border-radius:14px}.infos .etat i{width:28px;height:44px}.infos h2{font-size:40px}}
 @media(max-width:799px){nav{display:none}}
 @media(max-width:360px){.jours button{font-size:15px}}
 summary{list-style:none;position:relative;padding-right:44px}summary::-webkit-details-marker{display:none}summary::after{content:"";position:absolute;right:8px;top:22px;width:11px;height:11px;border:solid var(--croute);border-width:0 3px 3px 0;transform:rotate(45deg)}details[open] summary::after{top:29px;transform:rotate(225deg)}

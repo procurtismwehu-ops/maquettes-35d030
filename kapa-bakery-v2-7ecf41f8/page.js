@@ -8,7 +8,6 @@ const JJ=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'],JF=['lundi','mardi','mercre
 const ouvert=auj&&h>=7&&h<19;C.toggle('vert',!!ouvert);
 const etat=ouvert?`C’est vert, ouvert jusqu’à 19${N}h`:auj&&h<7?`Le feu passe au vert à 7${N}h`:auj===6||(!auj)?`Fermé, on rouvre mardi à 7${N}h`:`Fermé, on rouvre demain à 7${N}h`;
 $$('.etat span').forEach(e=>e.textContent=etat);
-if(!ouvert){const s=$('#venir source'),i=$('#venir img');s.srcset='img/facade-l-rouge.webp';i.src='img/facade-p-rouge.webp';i.alt='La boulangerie d’angle en brique rouge, feu piéton au rouge'}
 /* panier */
 const L=$$('#liste li'),sac=new Map();
 const parNom=n=>L.find(l=>l.dataset.n===n);
@@ -29,7 +28,7 @@ $('#cherche').oninput=e=>{const q=nu(e.target.value.trim());let n=0;$$('#liste s
 const J=$('.jours'),etal=$('.etal');
 JF.forEach((j,i)=>{const b=document.createElement('button');b.type='button';b.textContent=j.slice(0,3);b.setAttribute('aria-label',j);b.onclick=()=>jour(i);J.append(b)});
 function jour(i){[...J.children].forEach((b,k)=>b.setAttribute('aria-pressed',k===i));const im=etal.querySelector('img'),u=etal.querySelector('ul'),h3=etal.querySelector('h3'),p=etal.querySelector('p');
- const T=i===0?['miche','Lundi, le four se repose.','Prenez votre pain le dimanche, ou revenez mardi dès 7 h.',[]]:i===6?['babka','Dimanche, la babka.','Elle ne sort que ce jour-là, avec les pains du week-end.',['Babka','Cardamom bun','Pain Nordique aux fruits','Pain Olives vertes']]:i===5?['table','Samedi, les pains du week-end.','Fruits, olives vertes et cardamome ne sortent que le samedi et le dimanche.',['Pain Nordique aux fruits','Pain Olives vertes','Cardamom bun','Cinnamon bun']]:['miche',`${JF[i][0].toUpperCase()+JF[i].slice(1)}, dès 7 h.`,'Les pains au levain de tous les jours, et la pâte filo pour midi.',['Pain Tradition','Pain Campagne','Pain Noix, noisettes, miel','Croissant']];
+ const T=i===0?['miche','Lundi, le four se repose.','Prenez votre pain le dimanche, ou revenez mardi dès 7 h.',[]]:i===6?['babka','Dimanche, la babka.','Elle ne sort que ce jour-là, avec les pains du week-end.',['Babka','Cardamom bun','Pain Nordique aux fruits','Pain Olives vertes']]:i===5?['panier','Samedi, les pains du week-end.','Fruits, olives vertes et cardamome ne sortent que le samedi et le dimanche.',['Pain Nordique aux fruits','Pain Olives vertes','Cardamom bun','Cinnamon bun']]:['miche',`${JF[i][0].toUpperCase()+JF[i].slice(1)}, dès 7 h.`,'Les pains au levain de tous les jours, et la pâte filo pour midi.',['Pain Tradition','Pain Campagne','Pain Noix, noisettes, miel','Croissant']];
  im.src=`img/${T[0]}.webp`;h3.textContent=T[1].replace(' h',N+'h');p.textContent=T[2].replace(' h.',N+'h.');u.replaceChildren(...T[3].map(n=>{const l=document.createElement('li'),s=document.createElement('span'),b=document.createElement('b'),o=parNom(n);s.textContent=n;b.textContent=o?eur(+o.dataset.p):'';l.append(s,b);return l}))}
 jour(auj);
 /* la tourte qui tourne */
