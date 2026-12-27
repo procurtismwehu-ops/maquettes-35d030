@@ -11,7 +11,7 @@ h1,h2,h3{font-family:Marcellus,Optima,serif;font-weight:400;line-height:1.04;tex
 #fond img,#fond canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .gl #fond img{display:none}
 #haut{position:fixed;z-index:5;inset:0 0 auto;display:flex;align-items:center;gap:26px;padding:calc(12px + env(safe-area-inset-top)) var(--m) 12px}
-#haut.papier{background:#f7f1f2f7;color:var(--encre)}
+#haut.papier{background:#f7f1f2fd;color:var(--encre)}
 .marque{margin-right:auto;display:flex;min-width:44px}.marque svg{height:50px;width:42px}.marque text{font-family:Marcellus,serif;fill:currentColor}
 nav{display:flex;gap:26px}nav a{min-height:44px;display:flex;align-items:center;text-decoration:none}nav a:hover{text-decoration:underline;text-underline-offset:6px}
 .b{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border:1.500px solid currentColor;font:600 16px/1 Figtree,sans-serif;text-decoration:none;color:inherit;background:none;border-radius:4px 24px 4px 24px;transition:background .2s,color .2s}
