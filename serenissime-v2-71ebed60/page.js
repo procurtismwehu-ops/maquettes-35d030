@@ -44,7 +44,7 @@ function goutte(v){if(!ac||$('#son').getAttribute('aria-pressed')!=='true')retur
 const cv=$('#eau'),gl=cv.getContext('webgl',{alpha:false,antialias:false,powerPreference:'high-performance'});
 const haut=$('#haut'),papier=$('#papier');
 /* scène : image, calme (0 plat, 1 agité), cadrage horizontal et vertical */
-const S={lotus:{a:.10},jambes:{a:.62,y:.07},nuque:{a:.40},mains:{a:.26,y:.05},visage:{a:.13,y:.07},corps:{a:.03}};
+const S={lotus:{a:.10},jambes:{a:.62,y:.07},nuque:{a:.40},mains:{a:.26,y:.05},visage:{a:.13,y:.05},corps:{a:.03}};
 function scene(){const y=scrollY,[a,h]=plage(),v=innerHeight;
  if(y<a-v*.45)return'lotus';
  if(papier.getBoundingClientRect().bottom<v*.75)return'lotus';
