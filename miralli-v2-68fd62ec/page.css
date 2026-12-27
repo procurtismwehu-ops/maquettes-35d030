@@ -53,3 +53,10 @@ details{border-bottom:1px solid #2b121b26;max-width:900px}summary{list-style:non
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 @media(max-height:700px) and (max-width:799px){.colle h2{font-size:30px}.colle{padding-top:76px}#aide{display:none}}
 summary::-webkit-details-marker{display:none}summary::after{content:"";position:absolute;right:8px;top:23px;width:11px;height:11px;border:solid var(--lie);border-width:0 2px 2px 0;transform:rotate(45deg)}details[open] summary::after{top:29px;transform:rotate(225deg)}
+
+.cache{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+#vitrine::before,#venir::before{content:"";position:absolute;z-index:-1;inset:0;pointer-events:none;background:linear-gradient(#150a0fb0,#150a0f00 130px)}#venir{position:relative}
+#vitrine .colle::after{content:"";position:absolute;z-index:-1;inset:auto 0 0;height:46%;background:linear-gradient(#150a0f00,#150a0fe0)}
+#venir h2{font-size:clamp(34px,3.4vw,50px);margin-bottom:14px;text-shadow:none}
+@media(max-width:799px){#vitrine h1{margin-top:auto}#vitrine .bas{margin-top:14px}#vitrine .quoi{font-size:22px;line-height:1.25}}
+@media(min-width:800px){#venir .infos{margin-left:auto}}

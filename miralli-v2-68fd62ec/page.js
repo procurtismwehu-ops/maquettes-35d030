@@ -66,9 +66,9 @@ const PETALES={p:{c:[.5,690/1800,.44],a:[0,1,2,3,4].map(i=>(-90+72*i)*Math.PI/18
 const pc=$('#petales'),px=pc.getContext('2d');
 function taille(){W=cv.clientWidth;H=cv.clientHeight;const D=Math.min(devicePixelRatio||1,W>900?1.5:2);cv.width=W*D|0;cv.height=H*D|0;gl.viewport(0,0,cv.width,cv.height);const d=Math.min(devicePixelRatio||1,1.5);pc.width=W*d;pc.height=H*d;px.setTransform(d,0,0,d,0,0);const s=W>H?'l':'p';if(s!==sens){sens=s;nxt=null;prog=0;cur=scene();charge(cur)}tempete();reveil()}
 let mx=0,my=0,tx=-.6,ty=.3,touche=0,vent=0;
-const CAD={'vitrine-p':[.5,.5,.42,.62],'vitrine-l':[.5,.5,.4,.62],'main-p':[.5,.5],'main-l':[.5,.5],'fleur-p':[.5,.5],'fleur-l':[.5,.5],...(window.CADRES||{})};
+const CAD={'vitrine-p':[.5,.5,.26,.78],'vitrine-l':[.5,.5,.3,.68],'main-p':[.5,.5],'main-l':[.5,.5],'fleur-p':[.5,.5],'fleur-l':[.5,.5],...(window.CADRES||{})};
 function cadre(n,g){const s=W/H,r=g.r;let sx=1,sy=1;if(s>r)sy=r/s;else sx=s/r;const c=CAD[n+'-'+sens];let cx=c[0],cy=c[1],z=1.03+.012*Math.sin(tps*.25);
- if(n==='vitrine'){const e=secs[0].getBoundingClientRect(),q=Math.max(0,Math.min(1,-e.top/(e.height-H)));if(e.bottom>0){const k=q*q*(3-2*q);z=1.02+k*1.25;cx+=(c[2]-cx)*k;cy+=(c[3]-cy)*k}}
+ if(n==='vitrine'){const e=secs[0].getBoundingClientRect(),q=Math.max(0,Math.min(1,-e.top/(e.height-H)));if(e.bottom>0){const k=q*q*(3-2*q);z=1.02+k*1.25;cx+=(c[2]-cx)*k;cy+=(c[3]-cy)*k}else if(sens==='l'){z=1.95;cx=.2;cy=.9}}
  sx/=z;sy/=z;cx=Math.max(sx/2,Math.min(1-sx/2,cx));cy=Math.max(sy/2,Math.min(1-sy/2,cy));return[sx,sy,cx,cy]}
 /* pétales qui tombent */
 const spr=[0,1,2].map(i=>{const c=document.createElement('canvas');c.width=c.height=80;const x=c.getContext('2d');x.translate(40,40);x.filter=i===2?'blur(3px)':'blur(.6px)';forme(x,62);const g=x.createLinearGradient(-10,30,8,-30);g.addColorStop(0,'#c98d9b');g.addColorStop(.35,'#f0dadf');g.addColorStop(1,'#fffafa');x.fillStyle=g;x.fill();return c});
